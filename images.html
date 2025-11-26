@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contoh Gambar - Pencemaran | Fitrya Irfan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-ungu tidy">
+  <header class="topbar">
+    <div class="identity">
+      <h1>Contoh Gambar</h1>
+      <p>oleh Fitrya Irfan — 202431073</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gallery card">
+      <h2>Gambar Pencemaran Lingkungan</h2>
+
+      <div class="grid gallery-grid">
+        <!-- 7 kartu; gambar contoh dari unsplash -->
+        <div class="card image-card">
+          <img src="pencemaran udara.jpg" alt="Pencemaran udara" />
+          <p>Emisi Kendaraan — sumber pencemaran udara.</p>
+          <a class="download" href="pencemaran udara.jpg" download>Download</a>
+        </div>
+
+        <div class="card image-card">
+          <img src="pencemaran air.jpg" alt="Limbah industri" />
+          <p>Limbah Industri ke Sungai.</p>
+          <a class="download" href="pencemaran air.jpg" download>Download</a>
+        </div>
+
+        <div class="card image-card">
+          <img src="plastik.jpg" alt="Sampah plastik" />
+          <p>Sampah Plastik di Pantai.</p>
+          <a class="download" href="plastik.jpg" download>Download</a>
+        </div>
+
+        <div class="card image-card">
+          <img src="pencemaran tanah.jpg" alt="Pencemaran tanah" />
+          <p>Pencemaran Tanah oleh Limbah Padat.</p>
+          <a class="download" href="pencemaran tanah.jpg" download>Download</a>
+        </div>
+
+        <div class="card image-card">
+          <img src="Pencemaran Suara.jpg" alt="Polusi suara" />
+          <p>Polusi Suara di Perkotaan.</p>
+          <a class="download" href="Pencemaran Suara.jpg" download>Download</a>
+        </div>
+
+        <div class="card image-card">
+          <img src="Pencemaran Cahaya.jpg" alt="Pencemaran cahaya" />
+          <p>Pencemaran Cahaya (Light Pollution).</p>
+          <a class="download" href="Pencemaran Cahaya.jpg" download>Download</a>
+        </div>
+
+        <div class="card image-card">
+          <img src="Pencemaran Radioaktif.jpg" alt="Pestisida pada pangan" />
+          <p>Residu Pestisida pada Pangan.</p>
+          <a class="download" href="Pencemaran Radioaktif.jpg" download>Download</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="controls">
+      <button id="backBtn" class="btn">Kembali</button>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2024 Fitrya Irfan - 202431073</p>
+    <p>Website Informasi Pencemaran Lingkungan</p>
+  </footer>
+
+  <script>
+    // back button returns to index.html
+    document.getElementById('backBtn').addEventListener('click', () => {
+      // try to preserve mode via localStorage
+      window.location.href = 'index.html';
+    });
+  </script>
+</body>
+</html>
